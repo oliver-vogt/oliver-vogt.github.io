@@ -185,7 +185,7 @@ See <a href="/research">Research</a>
 <hr style="border: none; border-top: 2px solid #0c246c; margin: 0.3em 0 1em 0;">
 <ul style="padding-left: 0; margin-left: 0; list-style: none;">
   <li style="display: flex; justify-content: space-between;">
-    <span>Norges Bank, Swiss National Bank, 29th Theories and Methods in Macro Conference, Annual Congress of the Swiss Society of Economics and Statistics, Annual Conference of the International Finance Society (Poster) </span>
+    <span>Norges Bank, Swiss National Bank, 29th Theories and Methods in Macro Conference, Annual Congress of the Swiss Society of Economics and Statistics, Annual Conference of the International Finance Society (Poster), 16th Workshop on Exchange Rates</span>
     <span>2026</span>
   </li>
   <li style="display: flex; justify-content: space-between;">

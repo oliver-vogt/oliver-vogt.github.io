@@ -29,7 +29,7 @@ FX Market Depth and Exchange Rate Volatility <span style="font-weight:400;"></sp
 Optimal FX Interventions with Limited Reserves <span style="font-weight:400;">(with <a href="https://sites.google.com/view/marcin-kolasa/home" target="_blank">Marcin Kolasa</a> and <a href="http://www.zabczyk.com" target="_blank">Pawel Zabczyk</a>)</span>
 </span>
 <br>
-Revise and Resubmit, <em>Journal of Monetary Economics</em>
+Conditionally accepted, <em>Journal of Monetary Economics</em>
 <details>
   <summary>
     Abstract&nbsp;|&nbsp;<a href="https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025261-source-pdf.pdf" target="_blank">IMF Working Paper</a>
